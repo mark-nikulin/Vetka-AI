@@ -1,0 +1,87 @@
+.transferLabel {
+  margin-inline-start: var(--vetka-spacing-small);
+}
+
+@container (max-width: 640px) {
+  button.transfer {
+    width: 32px;
+    padding: 0;
+  }
+
+  .transferLabel {
+    display: none;
+  }
+}
+
+.hint,
+.instructions {
+  margin: 0 0 var(--mantine-spacing-md);
+  color: var(--mantine-color-gray-7);
+  font-size: var(--mantine-font-size-sm);
+}
+
+.list {
+  max-block-size: 48dvh;
+  overflow-y: auto;
+  list-style: none;
+  margin: var(--mantine-spacing-sm) 0;
+  padding: 0;
+}
+
+.row {
+  padding: var(--mantine-spacing-sm) var(--vetka-spacing-small);
+  border-bottom: var(--vetka-border-width) solid var(--mantine-color-gray-3);
+  overflow-wrap: anywhere;
+}
+
+.choice,
+.file {
+  display: flex;
+  align-items: baseline;
+  gap: var(--vetka-spacing-small);
+  cursor: pointer;
+}
+
+.choice input,
+.file input {
+  flex: none;
+  accent-color: var(--mantine-primary-color-filled);
+}
+
+.file {
+  margin: var(--vetka-spacing-small) 0 0 var(--mantine-spacing-lg);
+}
+
+.content {
+  display: block;
+  white-space: pre-wrap;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--vetka-spacing-small);
+  margin-top: var(--mantine-spacing-md);
+}
+
+.target {
+  display: grid;
+  gap: var(--vetka-spacing-tight);
+}
+
+.target select {
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--vetka-control-height);
+  padding-inline: var(--mantine-spacing-sm);
+  border: var(--vetka-border-width) solid var(--mantine-color-gray-4);
+  border-radius: var(--mantine-radius-md);
+  background: var(--mantine-color-white);
+  color: inherit;
+  font: inherit;
+}
+
+.instructions {
+  margin-top: var(--mantine-spacing-md);
+}

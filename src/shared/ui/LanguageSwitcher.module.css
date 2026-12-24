@@ -1,0 +1,44 @@
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: var(--vetka-control-height);
+  padding: 0 9px;
+  border: 0;
+  border-radius: var(--mantine-radius-md);
+  color: var(--mantine-color-gray-9);
+  background: var(--mantine-color-white);
+  font: inherit;
+  font-size: var(--mantine-font-size-xs);
+  font-weight: var(--vetka-font-weight-semibold);
+  cursor: pointer;
+}
+
+.trigger:hover,
+.trigger[aria-expanded='true'] {
+  background: var(--mantine-color-gray-0);
+}
+
+.trigger:active {
+  background: var(--vetka-active);
+}
+
+.flag {
+  display: block;
+  width: var(--vetka-flag-size);
+  height: var(--vetka-flag-size);
+  border: var(--vetka-border-width) solid var(--mantine-color-gray-3);
+  border-radius: 50%;
+}
+
+.chevron {
+  width: var(--vetka-chevron-size);
+  height: var(--vetka-chevron-size);
+  border-right: var(--vetka-border-width) solid currentColor;
+  border-bottom: var(--vetka-border-width) solid currentColor;
+  transform: translateY(-25%) rotate(45deg);
+}
+
+.trigger[aria-expanded='true'] .chevron {
+  transform: translateY(25%) rotate(225deg);
+}

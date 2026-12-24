@@ -1,0 +1,106 @@
+.title {
+  min-inline-size: 0;
+  font-size: var(--mantine-h3-font-size);
+  font-weight: var(--vetka-font-weight-semibold);
+  overflow-wrap: anywhere;
+}
+
+.dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--mantine-spacing-sm) var(--mantine-spacing-xl);
+  margin: 0 0 var(--mantine-spacing-md);
+  font-size: var(--mantine-font-size-sm);
+}
+
+.dates dt,
+.meta {
+  color: var(--mantine-color-gray-7);
+}
+
+.dates dd {
+  margin: var(--vetka-spacing-tight) 0 0;
+  font-weight: var(--vetka-font-weight-semibold);
+}
+
+.section {
+  margin-top: var(--mantine-spacing-xl);
+  padding-top: var(--mantine-spacing-md);
+  border-block-start: var(--vetka-border-width) solid var(--mantine-color-gray-3);
+}
+
+.section h2 {
+  margin: 0 0 var(--mantine-spacing-xs);
+  font-size: var(--mantine-h4-font-size);
+}
+
+.list {
+  display: grid;
+  gap: var(--vetka-spacing-tight);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.branchLink,
+.sourceLink {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--vetka-spacing-tight) var(--vetka-spacing-small);
+  border-radius: var(--mantine-radius-md);
+  font-size: var(--mantine-font-size-sm);
+  overflow-wrap: anywhere;
+}
+
+.branchLink {
+  min-block-size: var(--vetka-control-height);
+  padding: var(--vetka-spacing-small);
+  color: var(--mantine-color-gray-9);
+  text-decoration: none;
+}
+
+.branchLink:hover {
+  background: var(--mantine-color-gray-1);
+}
+
+.branchLink:active {
+  background: var(--mantine-color-gray-2);
+}
+
+.branchLink svg {
+  flex: none;
+  color: var(--mantine-primary-color-8);
+}
+
+.branchTitle {
+  flex: 1;
+  min-inline-size: 0;
+  font-weight: var(--vetka-font-weight-semibold);
+}
+
+.attachmentGroup + .attachmentGroup {
+  margin-block-start: var(--vetka-spacing-tight);
+  padding-block-start: var(--vetka-spacing-small);
+  border-block-start: var(--vetka-border-width) solid var(--mantine-color-gray-3);
+}
+
+.sourceLink {
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  padding: var(--vetka-spacing-small);
+  color: var(--mantine-primary-color-8);
+  text-underline-offset: var(--vetka-spacing-tight);
+}
+
+.sourceLink:hover {
+  background: var(--mantine-primary-color-0);
+}
+
+.sourceLink:active {
+  background: var(--mantine-primary-color-1);
+}
+
+.sourceLink time {
+  color: var(--mantine-color-gray-7);
+}

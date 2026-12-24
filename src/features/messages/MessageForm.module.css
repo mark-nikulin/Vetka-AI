@@ -1,0 +1,150 @@
+.form {
+  container-type: inline-size;
+  padding: 10px;
+  border: 1px solid #ced9e3;
+  border-radius: 16px;
+  background: var(--vetka-surface);
+  box-shadow: 0 2px 6px #18263508;
+}
+
+.form:focus-within {
+  border-color: var(--mantine-primary-color-4);
+}
+
+.form[data-dragging='true'] {
+  background: var(--vetka-active);
+  outline: 2px dashed var(--mantine-primary-color-filled);
+}
+
+.fields {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.fields .editor {
+  min-height: 0;
+  padding: 3px 5px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.fields .editor::placeholder {
+  color: #728498;
+}
+
+.attachments {
+  max-block-size: 18dvh;
+  margin-bottom: var(--vetka-spacing-small);
+  overflow: auto;
+}
+
+.actions {
+  --tool-size: 32px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-block-start: 8px;
+}
+
+.tool {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  block-size: var(--tool-size);
+  min-inline-size: var(--tool-size);
+  padding: 0 7px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--vetka-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tool:hover {
+  background: var(--vetka-canvas);
+  color: var(--vetka-ink);
+}
+
+.tool[aria-pressed='true'],
+.tool[data-active='true'] {
+  color: var(--mantine-primary-color-8);
+  background: var(--vetka-active);
+}
+
+.divider {
+  flex: none;
+  block-size: 16px;
+  inline-size: 1px;
+  margin-inline: 3px;
+  background: var(--vetka-line);
+}
+
+.sendButton {
+  flex: none;
+  margin-inline-start: 4px;
+}
+
+.sendButton svg {
+  inline-size: 18px;
+  block-size: 18px;
+}
+
+.modelHint,
+.sendError {
+  margin: 6px 5px 0;
+  font-size: var(--mantine-font-size-xs);
+  color: var(--vetka-muted);
+  overflow-wrap: anywhere;
+}
+
+.modelHint button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--mantine-primary-color-8);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.sendError {
+  color: var(--mantine-color-red-8);
+}
+
+@container (max-width: 510px) {
+  .thinkingLabel {
+    display: none;
+  }
+}
+
+@container (max-width: 410px) {
+  .contextLabel,
+  .divider {
+    display: none;
+  }
+
+  .actions {
+    gap: 1px;
+  }
+
+  .fields .editor {
+    font-size: 16px;
+  }
+}
+
+@container (max-width: 290px) {
+  .actions {
+    --tool-size: 30px;
+  }
+
+  .tool {
+    padding: 0 5px;
+  }
+}

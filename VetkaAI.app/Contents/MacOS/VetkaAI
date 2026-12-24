@@ -1,0 +1,8 @@
+#!/bin/zsh
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+project_dir="$(cd -- "${0:A:h}/../../.." && pwd)"
+if ! command -v python3 >/dev/null; then
+    /usr/bin/osascript -e 'display alert "VetkaAI" message "Установите Python 3.11 или новее и снова откройте VetkaAI."'
+    exit 1
+fi
+exec python3 "$project_dir/scripts/desktop.py"

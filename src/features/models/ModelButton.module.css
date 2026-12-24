@@ -1,0 +1,60 @@
+.trigger {
+  display: flex;
+  align-items: center;
+  flex: 0 1 auto;
+  gap: 6px;
+  min-inline-size: 0;
+  max-inline-size: 18rem;
+  block-size: var(--tool-size);
+  margin-inline-start: auto;
+  padding-inline: 9px 7px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--vetka-canvas);
+  color: var(--vetka-ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+}
+
+.trigger:hover {
+  background: var(--vetka-active);
+}
+
+.trigger svg {
+  flex: none;
+  inline-size: 13px;
+  color: var(--vetka-muted);
+}
+
+.name {
+  min-inline-size: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  white-space: nowrap;
+  line-height: 1.8;
+  mask-image: linear-gradient(to right, transparent, black var(--left, 0px), black calc(100% - var(--right, 0px)), transparent);
+}
+
+.name[data-left] {
+  --left: 14px;
+}
+
+.name[data-right] {
+  --right: 14px;
+}
+
+.name:is([data-left], [data-right]) {
+  cursor: grab;
+}
+
+.trigger:active .name:is([data-left], [data-right]) {
+  cursor: grabbing;
+}
+
+.name::-webkit-scrollbar {
+  display: none;
+}

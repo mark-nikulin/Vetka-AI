@@ -1,0 +1,69 @@
+.search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--vetka-spacing-small);
+}
+
+.search input {
+  min-block-size: var(--vetka-control-height);
+}
+
+.results {
+  display: grid;
+  gap: var(--vetka-spacing-tight);
+  margin: 0;
+  padding: var(--vetka-spacing-tight);
+  list-style: none;
+}
+
+.result {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--vetka-spacing-small);
+  inline-size: 100%;
+  min-block-size: 36px;
+  padding: var(--vetka-spacing-small) var(--mantine-spacing-xs);
+  border-radius: var(--mantine-radius-md);
+  color: var(--vetka-ink);
+  font-size: var(--mantine-font-size-sm);
+  overflow-wrap: anywhere;
+}
+
+.result svg {
+  flex: none;
+  color: var(--vetka-muted);
+  transform: rotate(-90deg);
+}
+
+.result:hover {
+  background: var(--vetka-canvas);
+}
+
+.result[aria-pressed='true'] {
+  background: var(--vetka-active);
+  color: var(--mantine-primary-color-9);
+}
+
+.variants {
+  flex: 1 1 180px;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+.installed {
+  max-inline-size: 100%;
+}
+
+.installed :global(.mantine-Button-label) {
+  display: block;
+  height: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+button.installed {
+  height: auto;
+  padding-block: 6px;
+}

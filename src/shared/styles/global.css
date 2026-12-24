@@ -1,0 +1,34 @@
+:root {
+  --vetka-canvas: #f5f7fa;
+  --vetka-surface: #fff;
+  --vetka-line: #dce4ec;
+  --vetka-ink: #182635;
+  --vetka-muted: #506174;
+  --vetka-active: #e6f1fb;
+}
+
+body {
+  margin: 0;
+  background: var(--vetka-canvas);
+  color: var(--vetka-ink);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--vetka-shell-min-height);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex='0']:focus-visible {
+  outline: var(--vetka-focus-width) solid var(--mantine-primary-color-filled);
+  outline-offset: var(--vetka-focus-offset);
+}

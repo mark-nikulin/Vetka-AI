@@ -1,0 +1,9 @@
+fastapi>=0.121,<1
+httpx>=0.28,<1
+python-multipart>=0.0.22,<1
+uvicorn>=0.38,<1
+websockets>=15,<17
+cryptography>=46
+pypdf>=6.10,<8
+defusedxml>=0.7,<1
+Pillow>=12

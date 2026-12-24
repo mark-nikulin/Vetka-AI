@@ -1,0 +1,42 @@
+.button {
+  min-height: var(--vetka-control-height);
+  font-weight: var(--vetka-font-weight-semibold);
+}
+
+.button:where([data-size="xs"], [data-size^="compact-"]) {
+  min-height: 32px;
+  height: 32px;
+  padding-inline: 10px;
+  font-size: 12px;
+}
+
+.button:focus-visible {
+  outline: var(--vetka-focus-width) solid var(--mantine-primary-color-filled);
+  outline-offset: var(--vetka-focus-offset);
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(var(--vetka-border-width));
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.input:hover:not(:disabled) {
+  --input-bd: var(--mantine-color-gray-6);
+}
+
+.input:active:not(:disabled) {
+  --input-bd: var(--mantine-primary-color-6);
+}
+
+.input:focus-visible,
+.input:focus-within {
+  outline: var(--vetka-focus-width) solid var(--mantine-primary-color-filled);
+  outline-offset: var(--vetka-focus-offset);
+}
+
+.input:disabled {
+  cursor: not-allowed;
+}
